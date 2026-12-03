@@ -26,6 +26,7 @@ Then, once:
 |---|---|
 | `/x-growth-setup` | One-time install + auth check for `twitter-cli` |
 | `x-reply-strategist` skill | The full pipeline below |
+| `reply-angle-research` skill | Researched reply targets on X, Reddit, and Hacker News, with a gap angle and a draft in the person's voice. Read-only until explicit approval. |
 
 ## Pipeline
 
