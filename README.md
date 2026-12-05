@@ -1,6 +1,6 @@
 # skills
 
-A Claude Code marketplace hosting five independent plugins — **66 skills** for making videos, thinking clearly, generating ideas, pressure-testing product ideas, and growing on X.
+A Claude Code marketplace hosting five independent plugins — **67 skills** for making videos, thinking clearly, generating ideas, pressure-testing product ideas, and growing on X.
 
 Each plugin is self-contained and installs on its own. Install only what you want.
 
@@ -25,7 +25,7 @@ Restart Claude Code so commands, skills, and agents load.
 | **[video-gen](./video-gen)** | 20 | Description in, MP4 out. A 5-stage animated-video pipeline you can checkpoint, edit, and resume. |
 | **[thinking-models](./thinking-models)** | 40 | Mental models as invokable skills — for deciding, debugging, estimating, and stress-testing beliefs. |
 | **[creativity](./creativity)** | 3 | Divergent idea generation that fights mode-collapse and anchoring. |
-| **[x-growth](./x-growth)** | 2 | X/Twitter growth through researched, gated replies. |
+| **[x-growth](./x-growth)** | 3 | X/Twitter growth through researched, gated replies. |
 | **[proven-better-new](./proven-better-new)** | 1 | Pressure-test a product idea with Mark Pincus's Proven-Better-New framework. |
 
 ---
@@ -71,13 +71,14 @@ Each skill is a process with examples, a template, and a verification checklist.
 | **`constraint-based-creativity`** | Turns limitations into fuel: resource/format/rule/perspective constraints, limitation sprints, the subtraction game, format flips. |
 | **`creativity-sampler`** | Probability-weighted options across typicality zones (conventional → wild card), surfacing the hidden assumptions behind the "obvious" choice. Best at a decision point. |
 
-## x-growth — 2 skills
+## x-growth — 3 skills
 
 | Surface | What it does |
 |---|---|
 | `/x-growth-setup` | One-time install and auth for [`twitter-cli`](https://github.com/public-clis/twitter-cli) (reads browser cookies, no API keys). |
 | **`x-reply-strategist`** | Profile niche → search posts → monitor → brief → research → form an opinion (steelman + strawman + web evidence) → draft replies. Never drafts a reply until you've seen the briefing and picked a post. |
 | **`reply-angle-research`** | Find comment or reply targets on X, Reddit, or Hacker News → read the post and its sources in full → map what others already said → draft a reply in the person's voice. Nothing is posted until they approve a specific reply. |
+| **`marmiks-voice`** | Draft X posts, replies, LinkedIn, and email in Marmik Pandya's voice: one-liner replies, his actual stances, and the Bicycle limits. |
 
 ## proven-better-new — 1 skill
 
