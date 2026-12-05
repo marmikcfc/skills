@@ -26,6 +26,8 @@ Then, once:
 |---|---|
 | `/x-growth-setup` | One-time install + auth check for `twitter-cli` |
 | `x-reply-strategist` skill | The full pipeline below |
+| `reply-angle-research` skill | Researched reply targets on X, Reddit, and Hacker News, with a gap angle and a draft in the person's voice. Read-only until explicit approval. |
+| `marmiks-voice` skill | Marmik Pandya's voice for posts, replies, LinkedIn, and email, including one-liner drafts and the Bicycle limits. |
 
 ## Pipeline
 
