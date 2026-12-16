@@ -79,6 +79,7 @@ Each skill is a process with examples, a template, and a verification checklist.
 | **`x-reply-strategist`** | Profile niche → search posts → monitor → brief → research → form an opinion (steelman + strawman + web evidence) → draft replies. Never drafts a reply until you've seen the briefing and picked a post. |
 | **`reply-angle-research`** | Find comment or reply targets on X, Reddit, or Hacker News → read the post and its sources in full → map what others already said → draft a reply in the person's voice. Nothing is posted until they approve a specific reply. |
 | **`marmiks-voice`** | Draft X posts, replies, LinkedIn, and email in Marmik Pandya's voice: one-liner replies, his actual stances, and the Bicycle limits. |
+| **`reply-demo-videos`** | Make a personalised demo video for each person who replied on X: storyboard → Jev picks the format → owner's voice on RunPod → recorded Bicycle demo → Atmee bubble → Loom-style final. |
 
 ## proven-better-new — 1 skill
 

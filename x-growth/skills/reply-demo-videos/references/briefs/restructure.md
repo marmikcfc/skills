@@ -1,0 +1,24 @@
+# Rewrite storyboards in their assigned structure
+
+Input: <work>/sb/site/storyboards.json (JSON array; pick entries by `n`). Each entry has `recStructure`, the current Classic storyboard (`turns`, `tinyExample`, `picture`, `reply`, `factsToVerify`, `risk`) and, for most, a `timely` object with December 2026 research (`verdict`, `whatsNew`, `proposedBeats`, `factChecks`).
+
+Read <work>/sb/PATTERN.md first. All its rules still apply (plain English, example first, one picture per walk, every spoken sentence changes one thing on screen, no invented numbers, say-back mistake is a real misconception, reply ≤ 240 chars, no hashtags/emoji/hype). Reuse the existing tiny example, picture and facts where they fit; the job is to change the shape, not start over.
+
+Each structure must feel different in the first 15 seconds. Do not open every one with "short answer + offer chip".
+
+## The structures (turn order; P = push, everything else pull)
+
+- **guess** (Guess first): 1 `bet`: Bicycle turns their question into a guess with 2–3 chips on an island ("Which is faster: A, B or C?"). 2 `guess`: they pick the intuitive answer; Bicycle says one line ("Let's check."). 3 `walk` (P): the picture shows why the guess fails, 3–4 sections. 4 `cutin` on the same picture. 5 `sayback`: they restate the right answer; ✓ or a fix.
+- **expert** (Expert grades Bicycle): 1 `challenge`: they ask it the way an expert tests a student, using their real expertise (bio). 2 `answer` (P): a tight walk at expert level, 3 sections, no basics. 3 `pushback`: they dispute one specific point, a real point experts argue about. 4 `holdorconcede`: Bicycle shows evidence on the picture and either holds (with the reason) or concedes part of it honestly. 5 `scorecard`: island, "where we agree / where we differ".
+- **failure** (Start from the failure): 1 `broken`: they describe a failure they have seen; Bicycle replays it on the whiteboard as a short timeline. 2 `trace` (P): the walk goes backwards from the symptom to the cause, 3–4 sections. 3 `cutin`: "why didn't it just…?" on the timeline. 4 `fix`: island, what to change, biggest effect first. 5 `sayback`.
+- **sidebyside** (Two side by side): 1 `which`: they ask X or Y; two-sentence answer: different tools for different jobs. 2 `lanes` (P): the whiteboard splits into two lanes, same input in both, both advance step by step, 3–4 sections. 3 `split`: they point at the moment the lanes differ. 4 `whentouse`: island, two-column verdict. 5 `sayback`: they pick one for their own case; Bicycle checks it.
+- **news** (News hook): 1 `headline`: island with this week's dated headline and source (from `timely.whatsNew`; use only those facts, with their dates). 2 `meaning`: they ask what it means for them; two-sentence verdict. 3 `walk` (P): the mechanism under the news, 3–4 sections. 4 `thisweek`: island rows, what to do this week by role. 5 `sayback`.
+- **markup** (Person marks the picture): 1 `verdict` short answer + chip. 2 `walk` (P), 4 sections. 3 `mark`: mid-walk they circle one specific part of the picture (say exactly which) and ask "why this?". 4 `onthemark`: the circled part changes to answer it, then the walk's last section resumes. 5 `sayback`. The mark is the star; pick the step people actually find hardest.
+- **handoff** (Agent hand-off): 1 `verdict`: what Bicycle knows now + "let me check what changed this month". 2 `dispatch`: a research agent starts; a status chip sits on the board ("Checking December 2026…"). 3 `walk` (P): the explanation runs while the agent works, 3–4 sections. 4 `result`: the agent's finding lands and updates one line on the same island; use a real fact from `timely.whatsNew` with its date (if `timely` is absent or has nothing new, the agent reports "nothing has changed since June" and that is said plainly). 5 `sayback` with the fresh fact.
+- **short** (60-second cut): 1 `verdict` short answer + chip. 2 `walk` (P): 3 sections, about 8 beats, ends on the payoff. Nothing else. Length "~1 min".
+
+## December 2026 fixes
+If `timely.verdict` is "update", the rewrite must include its `proposedBeats` (adapted to the new shape) and must not repeat any claim `timely.factChecks` marks "wrong". For "minor", include the optional line only if it fits naturally. Add any new facts to `factsToVerify`.
+
+## Output
+For each storyboard, write an object with exactly these fields: `n`, `structure` (the key above), `title`, `length`, `angle`, `tinyExample`, `picture`, `turns` (same beat schema as PATTERN.md; `kind` = the turn keys above; `mode` pull|push; `board`; `person`; `beats` with `section` only on push turns), `reply`, `factsToVerify`, `risk`. Write a JSON array to the output path you are given and validate it with jq. Use they/them for real people in any note. Do not touch other files. Reply with one line per storyboard: n, handle, structure, first line the person says.
